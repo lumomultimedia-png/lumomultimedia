@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMO Multimedia Space — Creative Portfolio</title>
+<meta name="description" content="LUMO Multimedia Space — video editing, posters, thumbnails, photography and digital marketing.">
+<style>
+:root{--bg:#07050b;--card:#100b18;--text:#fff;--muted:#bdb3c8;--p:#9b35ff;--p2:#e400ff;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at 70% 0%,#24083a 0,transparent 35%),var(--bg);color:var(--text);overflow-x:hidden}
+a{text-decoration:none;color:inherit}.container{width:min(1180px,92%);margin:auto}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 4%;background:rgba(7,5,11,.72);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.navlogo{height:48px;width:48px;object-fit:cover;border-radius:12px}.links{display:flex;gap:24px;font-size:14px}.links a{color:#ddd;transition:.3s}.links a:hover{color:#d55cff}
+.menu{display:none;background:none;border:0;color:#fff;font-size:24px}
+.hero{min-height:100vh;display:grid;place-items:center;padding:130px 0 80px;position:relative}
+.glow{position:absolute;width:520px;height:520px;background:#8b20ff;filter:blur(150px);opacity:.2;border-radius:50%;right:-150px;top:100px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}
+.eyebrow{color:#d75cff;letter-spacing:4px;font-size:12px;font-weight:700;margin-bottom:18px}
+h1{font-size:clamp(50px,8vw,100px);line-height:.88;letter-spacing:-5px}
+.grad{background:linear-gradient(90deg,#fff,#d83cff,#7b35ff);-webkit-background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:18px;line-height:1.7;max-width:650px;margin:25px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 20px;border-radius:999px;background:linear-gradient(90deg,#8b2cff,#df19ff);font-weight:700;margin-right:10px;box-shadow:0 10px 35px rgba(181,35,255,.25);transition:.3s}.btn:hover{transform:translateY(-3px)}
+.logo-stage{display:grid;place-items:center;min-height:450px;border:1px solid var(--line);border-radius:30px;background:linear-gradient(145deg,rgba(157,45,255,.12),rgba(255,255,255,.02));box-shadow:inset 0 0 80px rgba(170,40,255,.08)}
+.logo-stage img{width:min(410px,78%);mix-blend-mode:screen;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px) scale(1.02)}}
+section{padding:100px 0}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:35px}.section-head h2{font-size:clamp(36px,5vw,65px);letter-spacing:-3px}.section-head p{max-width:520px;color:var(--muted);line-height:1.6}
+.workgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.work{position:relative;overflow:hidden;border-radius:20px;background:var(--card);border:1px solid var(--line);min-height:500px}.work img{width:100%;height:100%;object-fit:cover;display:block;transition:.7s}.work:hover img{transform:scale(1.06)}.work:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.9))}
+.label{position:absolute;z-index:2;bottom:20px;left:20px}.label b{display:block;font-size:21px}.label span{color:#d3c5da;font-size:13px}
+.videos{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.video-card{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden}.video-card video{width:100%;display:block;aspect-ratio:16/9;background:#000}.video-info{padding:20px}.video-info h3{margin-bottom:7px}.video-info p{color:var(--muted);font-size:14px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:30px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,rgba(167,42,255,.1),rgba(255,255,255,.02));transition:.35s}.service:hover{transform:translateY(-7px);border-color:#a93cff}.num{color:#c14cff;font-weight:800;font-size:12px;letter-spacing:2px}.service h3{font-size:24px;margin:16px 0 10px}.service p{color:var(--muted);line-height:1.6}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.stat{padding:28px;border-top:1px solid #8e2cff}.stat strong{font-size:55px}.stat span{display:block;color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;gap:12px}.tool{padding:13px 18px;border:1px solid var(--line);border-radius:999px;background:#0d0912;color:#ddd}
+.cta{border-radius:30px;padding:70px 7%;background:radial-gradient(circle at 80% 20%,#7e21a9,transparent 35%),linear-gradient(135deg,#24102e,#0b0710);border:1px solid var(--line)}
+.cta h2{font-size:clamp(38px,6vw,75px);letter-spacing:-3px;margin-bottom:18px}.cta p{color:var(--muted);margin-bottom:28px}
+footer{padding:55px 0;border-top:1px solid var(--line);color:var(--muted)}.footergrid{display:flex;justify-content:space-between;gap:30px}.footerlogo{display:flex;align-items:center;gap:14px;color:#fff;font-weight:800}.footerlogo img{width:50px;height:50px;object-fit:cover;border-radius:10px}
+.reveal{opacity:0;transform:translateY(25px);transition:1s}.reveal.show{opacity:1;transform:none}
+.cursor{position:fixed;width:18px;height:18px;border:1px solid #d447ff;border-radius:50%;pointer-events:none;z-index:100;mix-blend-mode:difference;transform:translate(-50%,-50%)} 
+@media(max-width:800px){.links{display:none}.menu{display:block}.hero-grid{grid-template-columns:1fr}.logo-stage{min-height:330px}.workgrid,.services,.videos{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:15px}.footergrid{display:block}.footergrid>*+*{margin-top:20px}}
+
+.whatsapp-btn{background:linear-gradient(90deg,#7b2cff,#df19ff)!important;color:#fff!important}
+.whatsapp-btn:hover{filter:brightness(1.08)}
+.floating-wa{position:fixed;right:20px;bottom:20px;z-index:100;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#7b2cff,#df19ff);color:#fff;font:800 15px Arial;box-shadow:0 10px 35px rgba(157,53,255,.40);text-decoration:none}.floating-wa:hover{transform:scale(1.06)}</style>
+</head>
+<body>
+<div class="cursor" id="cursor"></div>
+<nav>
+  <a href="#home"><img class="navlogo" src="assets/lumo-logo.jpg" alt="LUMO logo"></a>
+  <div class="links"><a href="#work">Work</a><a href="#video">Video</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+  <button class="menu" onclick="document.querySelector('.links').style.display=document.querySelector('.links').style.display==='flex'?'none':'flex'">☰</button>
+<a href="admin.html" style="position:fixed;right:18px;bottom:18px;z-index:99;padding:12px 16px;border-radius:999px;background:linear-gradient(90deg,#8b2cff,#df19ff);color:#fff;font:700 13px Arial;box-shadow:0 8px 30px #8b2cff55">ADMIN / UPLOAD</a></nav>
+
+<a class="floating-wa" href="https://wa.me/916374539131?text=Hi%20Lumo%20Multimedia%20Space%21%20I%27m%20interested%20in%20your%20creative%20services.%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Lumo">WA</a><main>
+<section class="hero" id="home">
+ <div class="glow"></div>
+ <div class="container hero-grid">
+  <div class="reveal">
+   <div class="eyebrow">CREATIVE AGENCY · PRODUCTION · DIGITAL</div>
+   <h1>CREATE.<br><span class="grad">EDIT.</span><br>ELEVATE.</h1>
+   <p>LUMO Multimedia Space creates premium visual content for brands — from cinematic video editing and posters to thumbnails, photography and Meta advertising.</p>
+   <a class="btn" href="#work" aria-label="View Lumo portfolio work">VIEW MY WORK →</a>
+   <a class="btn whatsapp-btn" href="https://wa.me/916374539131?text=Hi%20Lumo%20Multimedia%20Space%21%20I%27m%20interested%20in%20your%20creative%20services.%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat with Lumo on WhatsApp">WHATSAPP →</a>
+  </div>
+  <div class="logo-stage reveal"><img src="assets/lumo-logo.jpg" alt="Lumo Multimedia Space logo"></div>
+ </div>
+</section>
+
+<section id="work">
+ <div class="container">
+  <div class="section-head reveal"><div><div class="eyebrow">SELECTED WORK</div><h2>POSTERS THAT<br><span class="grad">STOP THE SCROLL.</span></h2></div><p>These are your uploaded designs, displayed directly inside the portfolio. Click or hover to explore each creative.</p></div>
+  <div class="workgrid">
+   <article class="work reveal"><img src="assets/posters/poster-01.jpg" alt="Tanura Bakers and Cafe pasta Spider-Man poster"><div class="label"><b>Tanura — Pasta Campaign</b><span>Poster Design · Food Creative</span></div></article>
+   <article class="work reveal"><img src="assets/posters/poster-02.jpg" alt="Coffee Inspiration poster"><div class="label"><b>Coffee Inspiration</b><span>Poster Design · Product Creative</span></div></article>
+   <article class="work reveal"><img src="assets/posters/poster-03.jpg" alt="Tanura pasta launching poster"><div class="label"><b>Tanura — Pasta Launch</b><span>Campaign Poster · Advertising</span></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="video">
+ <div class="container">
+  <div class="section-head reveal"><div><div class="eyebrow">MOTION & VIDEO</div><h2>WATCH THE<br><span class="grad">EDIT.</span></h2></div><p>Your two uploaded videos are embedded below. They are playable directly from the portfolio website.</p></div>
+  <div class="videos">
+   <article class="video-card reveal"><video controls preload="metadata" playsinline><source src="assets/videos/video-01.mp4" type="video/mp4">Your browser does not support video.</video><div class="video-info"><h3>LUMO VIDEO PROJECT 01</h3><p>Video Editing · Motion · Social Content</p></div></article>
+   <article class="video-card reveal"><video controls preload="metadata" playsinline><source src="assets/videos/video-02.mp4" type="video/mp4">Your browser does not support video.</video><div class="video-info"><h3>LUMO VIDEO PROJECT 02</h3><p>Video Editing · Reels · Brand Content</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="container">
+  <div class="section-head reveal"><div><div class="eyebrow">WHAT LUMO DOES</div><h2>ONE SPACE.<br><span class="grad">EVERY CREATIVE.</span></h2></div></div>
+  <div class="services">
+   <div class="service reveal"><div class="num">01 / VIDEO</div><h3>Video Editing</h3><p>Cinematic edits, reels, social videos, transitions, sound design and branded motion content.</p></div>
+   <div class="service reveal"><div class="num">02 / DESIGN</div><h3>Posters & Thumbnails</h3><p>Premium social creatives, advertising posters, YouTube thumbnails and campaign visuals.</p></div>
+   <div class="service reveal"><div class="num">03 / MARKETING</div><h3>Meta Ads</h3><p>Creative-first Meta advertising assets designed to communicate clearly and convert attention.</p></div>
+ </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="container">
+  <div class="section-head reveal"><div><div class="eyebrow">ABOUT LUMO</div><h2>TECHNOLOGY<br>MEETS <span class="grad">CREATIVITY.</span></h2></div><p>LUMO combines modern AI-assisted workflows with human creative direction, professional editing and brand-focused storytelling.</p></div>
+  <div class="stats">
+   <div class="stat reveal"><strong>1+</strong><span>Years Experience</span></div>
+   <div class="stat reveal"><strong>100+</strong><span>Creative Projects</span></div>
+   <div class="stat reveal"><strong>50+</strong><span>Videos & Reels</span></div>
+  </div>
+  <div style="margin-top:45px" class="reveal"><div class="eyebrow">CREATIVE TOOLS</div><div class="tools"><span class="tool">Adobe Premiere Pro</span><span class="tool">After Effects</span><span class="tool">Photoshop</span><span class="tool">Illustrator</span><span class="tool">DaVinci Resolve</span><span class="tool">Canva</span><span class="tool">Meta Ads Manager</span></div></div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="container">
+  <div class="cta reveal">
+   <div class="eyebrow">START A PROJECT</div>
+   <h2>LET'S CREATE<br><span class="grad">SOMETHING BOLD.</span></h2>
+   <p>Tell LUMO what you want to create. We’ll turn the idea into a polished visual experience.</p>
+   <a class="btn" href="mailto:lumomultimedia@gmail.com?subject=LUMO%20Project%20Inquiry">EMAIL LUMO →</a>
+   <a class="btn whatsapp-btn" href="https://wa.me/916374539131?text=Hi%20Lumo%20Multimedia%20Space%21%20I%27m%20interested%20in%20your%20creative%20services.%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat with Lumo on WhatsApp">CHAT ON WHATSAPP →</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container footergrid">
+  <div class="footerlogo"><img src="assets/lumo-logo.jpg" alt="Lumo logo"><div>LUMO<br><small>CREATE. EDIT. ELEVATE.</small></div></div>
+  <div>lumomultimedia@gmail.com<br>+91 63745 39131</div>
+  <div>© 2026 Lumo Multimedia Space. All Rights Reserved.</div>
+ </div>
+</footer>
+
+<script>
+const cursor=document.getElementById('cursor');
+window.addEventListener('pointermove',e=>{cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px'});
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  document.querySelectorAll('a[href="#work"]').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      const el=document.getElementById('work');
+      if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth',block:'start'}); }
+    });
+  });
+  document.querySelectorAll('video').forEach(function(v){
+    v.addEventListener('error', function(){
+      if(!v.parentElement.querySelector('.video-fallback')){
+        const d=document.createElement('div');
+        d.className='video-fallback';
+        d.textContent='Video file could not be loaded. Add a valid MP4 from ADMIN / UPLOAD.';
+        d.style='padding:18px;color:#bdb3c8;background:#09060c;font:14px Arial';
+        v.parentElement.appendChild(d);
+      }
+    });
+  });
+});
+</script>
+</body>
+</html>
